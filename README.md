@@ -48,6 +48,11 @@ source .venv/bin/activate
 pip install --upgrade pip
 ```
 
+For Astra OOBE SDK X.X[TODO:version number not set] (wrynose) and above, Please use Python3.14 packages:
+```
+pip install -r requirements-py314.txt
+```
+
 For Astra OOBE SDK 2.0 (scarthgap) and above, Please use Python3.12 packages:
 ```
 pip install -r requirements-py312.txt
